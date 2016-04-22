@@ -20,4 +20,11 @@
 
 上面都是用自然语言描述的，针对某个具体的指标的当前值，我们可以这么描述：
 
+	{"metric": "cpu.idle", "tags": "host=10.2.3.4", "timestamp": 1461293142, "value": 76.58}
+	{"metric": "disk.io.util", "tags": "host=10.45.67.43,device=sda", "timestamp": 1461293142, "value": 56.3}
+	{"metric": "qps", "tags": "project=minos,module=backend,instance=10.211.21.13:8080,name=/v1/push", "timestamp": 1461293142, "value": 9867}
+	{"metric": "latency", "tags": "project=minos,module=frontend,instance=10.211.21.13:80,name=/v1/events", "timestamp": 1461293142, "value": 7658}
+
+每个`{}`内的部分我们称为一条监控数据，metric表示监控指标的名称，tags是针对监控指标的多维度描述信息，timestamp是采集这条监控指标的时间戳，单位是秒，value是当前这个指标在这个时间戳时采集的值。
+
 
