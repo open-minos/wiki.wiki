@@ -6,7 +6,7 @@ Minos是一款普适的监控系统，4个组件，5个repo，均使用Go编写�
 
 上一张简单的数据流图：
 
-
+![Minos-Infrastructure](https://raw.githubusercontent.com/open-minos/wiki/master/img/infrastructure.png)
 
 
 
